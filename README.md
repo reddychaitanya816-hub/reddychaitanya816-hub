@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 HI, I'M CHAITHU REDDY
+# 👋 HI, I'M CHAITHANYA REDDY
 
 ### 🚀 Aspiring AI / Machine Learning Developer
 
