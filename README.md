@@ -7,7 +7,7 @@
 
 B.Tech CSM Student | AI & ML Enthusiast
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:6a11cb&height=180&section=header&text=CHAITHU%20REDDY&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:6a11cb&height=180&section=header&text=CHAITHANYA%20REDDY&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 </div>
 
