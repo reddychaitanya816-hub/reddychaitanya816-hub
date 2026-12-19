@@ -1,40 +1,52 @@
-👋 Hi, I'm CHAITHANYA REDDY
 
-<h3 align="center">Aspiring AI / Machine Learning Developer</h3><p align="center">
-  🚀 B.Tech CSM Student | Exploring Artificial Intelligence & Machine Learning
-</p>---
+<div align="center">
 
-👨‍💻 About Me
+# 👋 HI, I'M CHAITHU REDDY
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering (CSM).
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Learning Python, Java, C and Web Development.
-- 🚀 Building programming skills through practical projects.
-- 🌱 Always learning new technologies.
+### 🚀 Aspiring AI / Machine Learning Developer
 
-🛠️ Skills & Technologies
+B.Tech CSM Student | AI & ML Enthusiast
 
-- Languages: Python, Java, C
-- Interests: Artificial Intelligence, Machine Learning
-- Tools: Git, GitHub, VS Code
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:6a11cb&height=180&section=header&text=CHAITHU%20REDDY&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-🎯 My Goals
+</div>
 
-- Improve my programming skills.
-- Build real-world AI/ML projects.
-- Contribute to open-source projects.
-- Become a skilled software developer.
+## 👨‍💻 About Me
 
-📊 GitHub Statistics
+- 🎓 B.Tech Computer Science (CSM) Student
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 💻 Learning Python, Java and C
+- 🚀 Passionate about technology and coding
+- 🌱 Always learning new things
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+## 🛠️ Skills & Technologies
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode"/>
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" width="48%"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+</p>
+
+## 🌐 Connect With Me
+
+- 💻 GitHub: https://github.com/YOUR_USERNAME
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! 
-  <br>
-  <b>Keep Learning | Keep Building | Keep Growing 🚀</b>
-</p>
+<div align="center">
+
+### ⭐ KEEP LEARNING | KEEP BUILDING ⭐
+
+</div>
+
